@@ -1,0 +1,35 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="organic-1" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+          <ellipse cx="40" cy="40" rx="20" ry="30" fill="#14b8a6" opacity="0.15" transform="rotate(45 40 40)"/>
+        </pattern>
+      </defs>
+  
+      <rect width="320" height="200" fill="#0d9488"/>
+      <rect width="320" height="200" fill="url(#organic-1)"/>
+  
+  
+  <!-- Flowing curved elements -->
+  <path d="M0,50 Q100,30 200,50 T400,50" stroke="#ccfbf1" stroke-width="3" fill="none" opacity="0.3"/>
+  <path d="M-50,150 Q150,130 250,150 T450,150" stroke="#ccfbf1" stroke-width="2" fill="none" opacity="0.2"/>
+  
+  <!-- Artistic company name placement -->
+  <text x="30" y="35" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.8px" transform="rotate(-2 30 35)">ファーストリテイリング</text>
+  
+  <!-- Flowing name design -->
+  <text x="35" y="90" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="200" letter-spacing="-0.3px">遠藤</text>
+  <text x="40" y="120" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2px">花子</text>
+  
+  <!-- Position with artistic flair -->
+  <text x="45" y="145" fill="#ccfbf1" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" style="font-style: italic;">部長</text>
+  
+  <!-- Contact in flowing layout -->
+  <g fill="#ccfbf1" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="220" y="120" transform="rotate(2 220 120)">遠藤.花子@corp.co.jp</text>
+    <text x="215" y="140" transform="rotate(-1 215 140)">03-2685-8132</text>
+  </g>
+  
+  <!-- Artistic watermark -->
+  <text x="280" y="180" fill="white" opacity="0.08" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" transform="rotate(5 280 180)">DEMO</text>
+</svg>

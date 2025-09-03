@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="stripes-16" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width="30" height="15" fill="#dc2626"/>
+          <rect width="30" height="15" y="15" fill="#ef4444" opacity="0.8"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#stripes-16)"/>
+  
+  
+  <!-- Professional grid layout -->
+  <rect x="20" y="20" width="280" height="160" fill="none" stroke="#fecaca" stroke-width="1" opacity="0.3"/>
+  <line x1="160" y1="20" x2="160" y2="180" stroke="#fecaca" stroke-width="1" opacity="0.2"/>
+  <line x1="20" y1="100" x2="300" y2="100" stroke="#fecaca" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Grid-based content -->
+  <text x="30" y="45" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">第一三共</text>
+  <text x="30" y="70" fill="#fecaca" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">ORGANIZATION</text>
+  
+  <text x="170" y="45" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">吉田</text>
+  <text x="170" y="70" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400">修</text>
+  
+  <text x="30" y="125" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500">マーケティング部長</text>
+  <text x="30" y="145" fill="#fecaca" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">POSITION</text>
+  
+  <g fill="#fecaca" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="170" y="125">吉田.修@inc.co.jp</text>
+    <text x="170" y="145">03-9551-1231</text>
+    <text x="170" y="165">www.daiichisankyo.co.jp</text>
+  </g>
+  
+  <text x="285" y="175" fill="white" opacity="0.1" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

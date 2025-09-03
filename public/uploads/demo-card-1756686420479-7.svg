@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="white-geo-7" x="0" y="0" width="50" height="50" patternUnits="userSpaceOnUse">
+          <rect width="50" height="50" fill="#ffffff"/>
+          <polygon points="25,5 45,20 35,40 15,40 5,20" fill="#faf5ff" opacity="0.3"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#white-geo-7)"/>
+  <rect width="320" height="200" stroke="#e2e8f0" stroke-width="2" fill="none"/>
+  
+  <!-- Flowing curved elements -->
+  <path d="M0,50 Q100,30 200,50 T400,50" stroke="#8b5cf6" stroke-width="3" fill="none" opacity="0.3"/>
+  <path d="M-50,150 Q150,130 250,150 T450,150" stroke="#8b5cf6" stroke-width="2" fill="none" opacity="0.2"/>
+  
+  <!-- Artistic company name placement -->
+  <text x="30" y="35" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.8px" transform="rotate(-2 30 35)">ラクス</text>
+  
+  <!-- Flowing name design -->
+  <text x="35" y="90" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="200" letter-spacing="-0.3px">山口</text>
+  <text x="40" y="120" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2px">花子</text>
+  
+  <!-- Position with artistic flair -->
+  <text x="45" y="145" fill="#8b5cf6" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" style="font-style: italic;">企画部長</text>
+  
+  <!-- Contact in flowing layout -->
+  <g fill="#8b5cf6" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="220" y="120" transform="rotate(2 220 120)">山口.花子@inc.co.jp</text>
+    <text x="215" y="140" transform="rotate(-1 215 140)">03-4016-6891</text>
+  </g>
+  
+  <!-- Artistic watermark -->
+  <text x="280" y="180" fill="#2d3748" opacity="0.08" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" transform="rotate(5 280 180)">DEMO</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="350" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="350" height="200" fill="#ffffff" stroke="#e5e5e5" stroke-width="2"/>
+  
+  <!-- Company logo area -->
+  <rect x="20" y="20" width="60" height="30" fill="#3b82f6" opacity="0.1"/>
+  <text x="50" y="40" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#3b82f6">LOGO</text>
+  
+  <!-- Company name -->
+  <text x="20" y="70" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">株式会社サンプル</text>
+  
+  <!-- Name -->
+  <text x="20" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2937">田中 太郎</text>
+  
+  <!-- Position -->
+  <text x="20" y="120" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">営業部長</text>
+  
+  <!-- Contact info -->
+  <text x="20" y="145" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">📧 tanaka@sample.co.jp</text>
+  <text x="20" y="160" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">📞 03-1234-5678</text>
+  <text x="20" y="175" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">🏢 東京都渋谷区渋谷1-1-1</text>
+</svg>

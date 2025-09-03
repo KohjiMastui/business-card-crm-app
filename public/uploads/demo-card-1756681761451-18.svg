@@ -1,0 +1,27 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="320" height="200" fill="#ffffff"/>
+  <rect width="320" height="200" stroke="#e5e5e5" stroke-width="2" fill="none"/>
+  
+  <!-- Minimal edge accent -->
+  <rect x="0" y="0" width="320" height="8" fill="#3b82f6" opacity="0.8"/>
+  
+  <!-- Ultra-clean company name -->
+  <text x="25" y="40" fill="#1a1a1a" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="2px">トヨタ自動車</text>
+  
+  <!-- Minimalist name presentation -->
+  <text x="25" y="80" fill="#1a1a1a" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="100">前田</text>
+  <text x="25" y="110" fill="#1a1a1a" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600">由美</text>
+  
+  <!-- Clean position -->
+  <text x="25" y="135" fill="#3b82f6" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="300">開発部長</text>
+  
+  <!-- Minimal contact info -->
+  <g fill="#1a1a1a" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="300">
+    <text x="25" y="165">前田.由美@ltd.co.jp</text>
+    <text x="25" y="185">03-4505-2078</text>
+  </g>
+  
+  <!-- Subtle watermark -->
+  <text x="295" y="195" fill="#1a1a1a" opacity="0.06" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

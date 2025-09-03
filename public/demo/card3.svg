@@ -1,0 +1,22 @@
+<svg width="350" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="350" height="200" fill="#ffffff" stroke="#e5e5e5" stroke-width="2"/>
+  
+  <!-- Company logo area -->
+  <rect x="20" y="20" width="60" height="30" fill="#f59e0b" opacity="0.1"/>
+  <text x="50" y="40" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#f59e0b">LOGO</text>
+  
+  <!-- Company name -->
+  <text x="20" y="70" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">デモ企業株式会社</text>
+  
+  <!-- Name -->
+  <text x="20" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2937">山田 次郎</text>
+  
+  <!-- Position -->
+  <text x="20" y="120" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">取締役</text>
+  
+  <!-- Contact info -->
+  <text x="20" y="145" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">📧 yamada@demo.com</text>
+  <text x="20" y="160" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">📞 090-1234-5678</text>
+  <text x="20" y="175" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">🌐 https://demo.com</text>
+</svg>

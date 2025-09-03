@@ -1,0 +1,32 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="320" height="200" fill="#ffffff"/>
+  <rect width="320" height="200" stroke="#cbd5e0" stroke-width="2" fill="none"/>
+  
+  <!-- Sophisticated header section -->
+  <rect x="0" y="0" width="320" height="55" fill="#2563eb" opacity="0.12"/>
+  <rect x="0" y="50" width="320" height="2" fill="#2563eb" opacity="0.8"/>
+  
+  <!-- Company name -->
+  <text x="25" y="32" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.8px">カオナビ</text>
+  
+  <!-- Person name -->
+  <text x="25" y="85" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">山本 太郎</text>
+  
+  <!-- Position -->
+  <text x="25" y="110" fill="#2563eb" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500">セールスマネージャー</text>
+  
+  <!-- Professional contact section -->
+  <rect x="20" y="130" width="280" height="50" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.4" rx="5"/>
+  
+  <!-- Contact labels and info -->
+  <g font-family="'Inter', 'Segoe UI', Arial, sans-serif">
+    <text x="30" y="148" fill="#2563eb" font-size="9" font-weight="600" opacity="0.8">EMAIL</text>
+    <text x="30" y="163" fill="#1a202c" font-size="11" font-weight="400">山本.太郎@group.co.jp</text>
+    <text x="180" y="148" fill="#2563eb" font-size="9" font-weight="600" opacity="0.8">PHONE</text>
+    <text x="180" y="163" fill="#1a202c" font-size="11" font-weight="400">03-4401-2395</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="45" fill="#1a202c" opacity="0.12" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

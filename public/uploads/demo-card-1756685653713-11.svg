@@ -1,0 +1,40 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <radialGradient id="radial-11" cx="50%" cy="50%" r="70%">
+          <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#d97706;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#b45309;stop-opacity:1" />
+        </radialGradient>
+      </defs>
+        <pattern id="overlay-circles-11" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+          <circle cx="20" cy="20" r="15" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        </pattern>
+  
+        <rect width="320" height="200" fill="url(#radial-11)"/>
+        <rect width="320" height="200" fill="url(#overlay-circles-11)"/>
+  
+  
+  <!-- Flowing curved elements -->
+  <path d="M0,50 Q100,30 200,50 T400,50" stroke="#fef3c7" stroke-width="3" fill="none" opacity="0.3"/>
+  <path d="M-50,150 Q150,130 250,150 T450,150" stroke="#fef3c7" stroke-width="2" fill="none" opacity="0.2"/>
+  
+  <!-- Artistic company name placement -->
+  <text x="30" y="35" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.8px" transform="rotate(-2 30 35)">第一三共</text>
+  
+  <!-- Flowing name design -->
+  <text x="35" y="90" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="200" letter-spacing="-0.3px">長谷川</text>
+  <text x="40" y="120" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2px">凛</text>
+  
+  <!-- Position with artistic flair -->
+  <text x="45" y="145" fill="#fef3c7" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" style="font-style: italic;">代表取締役社長</text>
+  
+  <!-- Contact in flowing layout -->
+  <g fill="#fef3c7" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="220" y="120" transform="rotate(2 220 120)">長谷川.凛@group.co.jp</text>
+    <text x="215" y="140" transform="rotate(-1 215 140)">03-5919-5320</text>
+  </g>
+  
+  <!-- Artistic watermark -->
+  <text x="280" y="180" fill="white" opacity="0.08" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" transform="rotate(5 280 180)">DEMO</text>
+</svg>

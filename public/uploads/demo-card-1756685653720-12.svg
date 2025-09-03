@@ -1,0 +1,39 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <filter id="shadow-12">
+          <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#f7fafc" flood-opacity="0.2"/>
+        </filter>
+      </defs>
+  
+      <rect width="320" height="200" fill="#ffffff"/>
+      <rect x="10" y="10" width="300" height="180" fill="#f7fafc" opacity="0.1"/>
+  
+  
+  <!-- Sophisticated header section -->
+  <rect x="0" y="0" width="320" height="55" fill="#d97706" opacity="0.12"/>
+  <rect x="0" y="50" width="320" height="2" fill="#d97706" opacity="0.8"/>
+  
+  <!-- Company name -->
+  <text x="25" y="32" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.8px">クラウドワークス</text>
+  
+  <!-- Person name -->
+  <text x="25" y="85" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">斎藤 隆</text>
+  
+  <!-- Position -->
+  <text x="25" y="110" fill="#d97706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500">フロントエンドエンジニア</text>
+  
+  <!-- Professional contact section -->
+  <rect x="20" y="130" width="280" height="50" fill="none" stroke="#d97706" stroke-width="1.5" opacity="0.4" rx="5"/>
+  
+  <!-- Contact labels and info -->
+  <g font-family="'Inter', 'Segoe UI', Arial, sans-serif">
+    <text x="30" y="148" fill="#d97706" font-size="9" font-weight="600" opacity="0.8">EMAIL</text>
+    <text x="30" y="163" fill="#2d3748" font-size="11" font-weight="400">斎藤.隆@company.co.jp</text>
+    <text x="180" y="148" fill="#d97706" font-size="9" font-weight="600" opacity="0.8">PHONE</text>
+    <text x="180" y="163" fill="#2d3748" font-size="11" font-weight="400">03-2959-4251</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="45" fill="#2d3748" opacity="0.12" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <filter id="shadow-2">
+          <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#f7fafc" flood-opacity="0.2"/>
+        </filter>
+      </defs>
+  
+      <rect width="320" height="200" fill="#ffffff"/>
+      <rect x="10" y="10" width="300" height="180" fill="#f7fafc" opacity="0.1"/>
+  
+  
+  <!-- Company name -->
+  <text x="25" y="35" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.5px">クラウドワークス</text>
+  
+  <!-- Person name -->
+  <text x="25" y="70" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">前田 凛</text>
+  
+  <!-- Position -->
+  <text x="25" y="95" fill="#d97706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400">取締役</text>
+  
+  <!-- Elegant divider line -->
+  <line x1="25" y1="110" x2="295" y2="110" stroke="#d97706" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Contact info with modern styling -->
+  <g fill="#d97706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">
+    <text x="25" y="135">✉ 前田.凛@inc.co.jp</text>
+    <text x="25" y="155">☎ 03-7068-8831</text>
+    <text x="25" y="175">🌐 crowdworks.co.jp</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="#2d3748" opacity="0.15" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

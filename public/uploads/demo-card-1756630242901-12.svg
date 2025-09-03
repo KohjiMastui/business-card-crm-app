@@ -1,0 +1,39 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <radialGradient id="radial-12" cx="50%" cy="50%" r="70%">
+          <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#d97706;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#b45309;stop-opacity:1" />
+        </radialGradient>
+      </defs>
+        <pattern id="overlay-circles-12" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+          <circle cx="20" cy="20" r="15" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        </pattern>
+  
+        <rect width="320" height="200" fill="url(#radial-12)"/>
+        <rect width="320" height="200" fill="url(#overlay-circles-12)"/>
+  
+  
+  <!-- Company name -->
+  <text x="25" y="35" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.5px">任天堂</text>
+  
+  <!-- Person name -->
+  <text x="25" y="70" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">鈴木 樹</text>
+  
+  <!-- Position -->
+  <text x="25" y="95" fill="#fef3c7" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400">取締役副社長</text>
+  
+  <!-- Elegant divider line -->
+  <line x1="25" y1="110" x2="295" y2="110" stroke="#fef3c7" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Contact info with modern styling -->
+  <g fill="#fef3c7" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">
+    <text x="25" y="135">✉ 鈴木.樹@ltd.co.jp</text>
+    <text x="25" y="155">☎ 03-4213-1742</text>
+    <text x="25" y="175">🌐 www.nintendo.co.jp</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="white" opacity="0.15" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+    <defs>
+      <linearGradient id="grad-5" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+  <rect width="320" height="200" fill="url(#grad-5)" stroke="none"/>
+  
+  <!-- Company name -->
+  <text x="20" y="30" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold">クラウドワークス</text>
+  
+  <!-- Person name -->
+  <text x="20" y="60" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold">佐々木 三郎</text>
+  
+  <!-- Position -->
+  <text x="20" y="85" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="12">データサイエンティスト</text>
+  
+  <!-- Divider line -->
+  <line x1="20" y1="100" x2="300" y2="100" stroke="#fef3c7" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Contact info with icons -->
+  <text x="20" y="125" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="11">✉ 佐々木.三郎@corp.co.jp</text>
+  <text x="20" y="145" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="11">☎ 03-4698-2413</text>
+  <text x="20" y="165" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="11">🌐 crowdworks.co.jp</text>
+  
+  <!-- Demo watermark -->
+  <text x="300" y="190" fill="white" opacity="0.2" font-family="'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

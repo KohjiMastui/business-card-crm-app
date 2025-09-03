@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="white-geo-15" x="0" y="0" width="50" height="50" patternUnits="userSpaceOnUse">
+          <rect width="50" height="50" fill="#ffffff"/>
+          <polygon points="25,5 45,20 35,40 15,40 5,20" fill="#faf5ff" opacity="0.3"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#white-geo-15)"/>
+  <rect width="320" height="200" stroke="#e2e8f0" stroke-width="2" fill="none"/>
+  
+  <!-- Professional grid layout -->
+  <rect x="20" y="20" width="280" height="160" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.3"/>
+  <line x1="160" y1="20" x2="160" y2="180" stroke="#8b5cf6" stroke-width="1" opacity="0.2"/>
+  <line x1="20" y1="100" x2="300" y2="100" stroke="#8b5cf6" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Grid-based content -->
+  <text x="30" y="45" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">freee</text>
+  <text x="30" y="70" fill="#8b5cf6" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">ORGANIZATION</text>
+  
+  <text x="170" y="45" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">坂本</text>
+  <text x="170" y="70" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400">拓海</text>
+  
+  <text x="30" y="125" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500">セールスマネージャー</text>
+  <text x="30" y="145" fill="#8b5cf6" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">POSITION</text>
+  
+  <g fill="#8b5cf6" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="170" y="125">坂本.拓海@inc.co.jp</text>
+    <text x="170" y="145">03-4227-5634</text>
+    <text x="170" y="165">corp.freee.co.jp</text>
+  </g>
+  
+  <text x="285" y="175" fill="#2d3748" opacity="0.1" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

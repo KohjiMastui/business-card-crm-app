@@ -1,0 +1,33 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="stripes-4" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width="30" height="15" fill="#7c3aed"/>
+          <rect width="30" height="15" y="15" fill="#8b5cf6" opacity="0.8"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#stripes-4)"/>
+  
+  
+  <!-- Company name -->
+  <text x="25" y="35" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.5px">カオナビ</text>
+  
+  <!-- Person name -->
+  <text x="25" y="70" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">池田 修</text>
+  
+  <!-- Position -->
+  <text x="25" y="95" fill="#e9d5ff" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400">代表取締役社長</text>
+  
+  <!-- Elegant divider line -->
+  <line x1="25" y1="110" x2="295" y2="110" stroke="#e9d5ff" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Contact info with modern styling -->
+  <g fill="#e9d5ff" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">
+    <text x="25" y="135">✉ 池田.修@group.co.jp</text>
+    <text x="25" y="155">☎ 03-3370-5255</text>
+    <text x="25" y="175">🌐 www.kaonavi.jp</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="white" opacity="0.15" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

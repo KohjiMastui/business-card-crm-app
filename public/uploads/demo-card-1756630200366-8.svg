@@ -1,0 +1,35 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <filter id="shadow-8">
+          <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#f7fafc" flood-opacity="0.2"/>
+        </filter>
+      </defs>
+  
+      <rect width="320" height="200" fill="#ffffff"/>
+      <rect x="10" y="10" width="300" height="180" fill="#f7fafc" opacity="0.1"/>
+  
+  
+  <!-- Professional grid layout -->
+  <rect x="20" y="20" width="280" height="160" fill="none" stroke="#d97706" stroke-width="1" opacity="0.3"/>
+  <line x1="160" y1="20" x2="160" y2="180" stroke="#d97706" stroke-width="1" opacity="0.2"/>
+  <line x1="20" y1="100" x2="300" y2="100" stroke="#d97706" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Grid-based content -->
+  <text x="30" y="45" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">ラクス</text>
+  <text x="30" y="70" fill="#d97706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">ORGANIZATION</text>
+  
+  <text x="170" y="45" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">田中</text>
+  <text x="170" y="70" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400">誠</text>
+  
+  <text x="30" y="125" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500">戦略企画室長</text>
+  <text x="30" y="145" fill="#d97706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">POSITION</text>
+  
+  <g fill="#d97706" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="170" y="125">田中.誠@corp.co.jp</text>
+    <text x="170" y="145">03-2212-8370</text>
+    <text x="170" y="165">www.rakus.co.jp</text>
+  </g>
+  
+  <text x="285" y="175" fill="#2d3748" opacity="0.1" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

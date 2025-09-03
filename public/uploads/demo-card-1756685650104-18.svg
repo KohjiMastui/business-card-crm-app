@@ -1,0 +1,38 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="texture-complex-18" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+          <rect width="8" height="8" fill="#d97706"/>
+          <rect x="2" y="2" width="4" height="4" fill="#f59e0b" opacity="0.3"/>
+          <circle cx="4" cy="4" r="1" fill="#f59e0b" opacity="0.5"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#texture-complex-18)"/>
+  
+  
+  <!-- Artistic decorative elements -->
+  <circle cx="275" cy="35" r="35" fill="#fef3c7" opacity="0.08"/>
+  <circle cx="290" cy="165" r="20" fill="#fef3c7" opacity="0.12"/>
+  <polygon points="20,20 24,20 22,35" fill="#fef3c7" opacity="0.7"/>
+  
+  <!-- Company name with modern accent -->
+  <rect x="20" y="20" width="3" height="30" fill="#fef3c7" rx="1.5"/>
+  <text x="35" y="37" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.5px">ダイキン工業</text>
+  
+  <!-- Stylized person name -->
+  <text x="25" y="78" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="200" letter-spacing="-0.5px">高橋</text>
+  <text x="25" y="108" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">太郎</text>
+  
+  <!-- Position with modern badge -->
+  <rect x="20" y="118" width="44" height="16" fill="#fef3c7" opacity="0.2" rx="8"/>
+  <text x="28" y="129" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500">開発部長</text>
+  
+  <!-- Modern contact info layout -->
+  <g fill="#fef3c7" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">
+    <text x="25" y="160">@ 高橋.太郎@corp.co.jp</text>
+    <text x="25" y="180">⌖ 03-4503-6052</text>
+  </g>
+  
+  <!-- Subtle demo watermark -->
+  <text x="25" y="15" fill="white" opacity="0.08" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8">DEMO</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="320" height="200" fill="#ffffff"/>
+  <rect width="320" height="200" stroke="#cbd5e0" stroke-width="2" fill="none"/>
+  
+  <!-- Split design with asymmetric layout -->
+  <rect x="0" y="0" width="120" height="200" fill="#2563eb" opacity="0.15"/>
+  <line x1="120" y1="0" x2="120" y2="200" stroke="#2563eb" stroke-width="2" opacity="0.8"/>
+  
+  <!-- Left section - Company info -->
+  <text x="15" y="30" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.5px">サイボウズ</text>
+  <text x="15" y="50" fill="#2563eb" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">COMPANY</text>
+  
+  <!-- Right section - Personal info -->
+  <text x="140" y="40" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">斎藤</text>
+  <text x="140" y="65" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="300">杏</text>
+  <text x="140" y="85" fill="#2563eb" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500">新規事業開発部長</text>
+  
+  <!-- Contact details -->
+  <g fill="#2563eb" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="140" y="120">✉ 斎藤.杏@company.co.jp</text>
+    <text x="140" y="140">☎ 03-5441-4889</text>
+    <text x="140" y="160">🌐 cybozu.co.jp</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="#1a202c" opacity="0.12" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

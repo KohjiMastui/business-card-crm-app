@@ -1,0 +1,152 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  firstName String?
+  lastName  String?
+  role      String   @default("user")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  communications Communication[]
+  opportunities  Opportunity[]
+  targets        Target[]
+}
+
+model Company {
+  id          String   @id @default(cuid())
+  name        String
+  industry    String?
+  size        String?
+  address     String?
+  website     String?
+  phone       String?
+  description String?
+  researchData String? // AI generated company research data (JSON)
+  researchedAt DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  contacts Contact[]
+}
+
+model Contact {
+  id         String   @id @default(cuid())
+  companyId  String
+  firstName  String
+  lastName   String
+  position   String?
+  department String?
+  email      String?
+  phone      String?
+  mobile     String?
+  notes      String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  
+  company        Company         @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  businessCards  BusinessCard[]
+  communications Communication[]
+  opportunities  Opportunity[]
+}
+
+model BusinessCard {
+  id              String   @id @default(cuid())
+  contactId       String?
+  imageUrl        String
+  ocrData         String?  // JSON string
+  confidenceScore Float?
+  status          String   @default("processing") // processing, completed, failed
+  processedAt     DateTime?
+  createdAt       DateTime @default(now())
+  
+  contact Contact? @relation(fields: [contactId], references: [id], onDelete: SetNull)
+}
+
+model Communication {
+  id           String   @id @default(cuid())
+  contactId    String
+  userId       String
+  type         String   // email, phone, meeting, other
+  content      String
+  date         DateTime
+  followUpDate DateTime?
+  createdAt    DateTime @default(now())
+  
+  contact Contact @relation(fields: [contactId], references: [id], onDelete: Cascade)
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Opportunity {
+  id        String   @id @default(cuid())
+  contactId String
+  userId    String
+  title     String
+  value     Float?
+  status    String   @default("lead") // lead, qualified, proposal, negotiation, closed-won, closed-lost
+  closeDate DateTime?
+  notes     String?
+  // Won deal details
+  wonValue     Float?    // Final won amount (may differ from estimated value)
+  revenueType  String?   // "one-time", "monthly", "annual"
+  contractDuration Int?  // Duration in months
+  startDate    DateTime?
+  endDate      DateTime?
+  wonAt        DateTime? // When the deal was marked as won
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  contact   Contact    @relation(fields: [contactId], references: [id], onDelete: Cascade)
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  proposals Proposal[]
+}
+
+model Proposal {
+  id            String   @id @default(cuid())
+  opportunityId String
+  title         String
+  content       String?
+  fileUrl       String?
+  sentDate      DateTime?
+  status        String   @default("draft") // draft, sent, viewed, accepted, rejected
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  
+  opportunity Opportunity @relation(fields: [opportunityId], references: [id], onDelete: Cascade)
+}
+
+model Target {
+  id              String   @id @default(cuid())
+  userId          String
+  // Revenue targets
+  monthlyRevenue  Float    @default(5000000)  // 月次売上目標
+  quarterlyRevenue Float   @default(15000000) // 四半期売上目標
+  yearlyRevenue   Float    @default(60000000) // 年次売上目標
+  // Deal count targets  
+  monthlyDeals    Int      @default(10)       // 月次受注件数目標
+  quarterlyDeals  Int      @default(30)       // 四半期受注件数目標
+  yearlyDeals     Int      @default(120)      // 年次受注件数目標
+  // Average deal size target
+  avgDealSize     Float    @default(500000)   // 平均受注額目標
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId]) // One target record per user
+}

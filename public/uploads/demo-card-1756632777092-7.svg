@@ -1,0 +1,35 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="circuit-7" x="0" y="0" width="50" height="50" patternUnits="userSpaceOnUse">
+          <rect width="50" height="50" fill="#065f46"/>
+          <path d="M10,10 L40,10 M25,10 L25,40 M10,40 L40,40" stroke="#10b981" stroke-width="1" opacity="0.4"/>
+          <circle cx="25" cy="25" r="3" fill="#10b981" opacity="0.3"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#circuit-7)"/>
+  
+  
+  <!-- Split design with asymmetric layout -->
+  <rect x="0" y="0" width="120" height="200" fill="#a7f3d0" opacity="0.15"/>
+  <line x1="120" y1="0" x2="120" y2="200" stroke="#a7f3d0" stroke-width="2" opacity="0.8"/>
+  
+  <!-- Left section - Company info -->
+  <text x="15" y="30" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.5px">KDDI</text>
+  <text x="15" y="50" fill="#a7f3d0" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">COMPANY</text>
+  
+  <!-- Right section - Personal info -->
+  <text x="140" y="40" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">池田</text>
+  <text x="140" y="65" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="300">和子</text>
+  <text x="140" y="85" fill="#a7f3d0" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500">フロントエンドエンジニア</text>
+  
+  <!-- Contact details -->
+  <g fill="#a7f3d0" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="140" y="120">✉ 池田.和子@inc.co.jp</text>
+    <text x="140" y="140">☎ 03-1371-5102</text>
+    <text x="140" y="160">🌐 www.kddi.com</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="white" opacity="0.12" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

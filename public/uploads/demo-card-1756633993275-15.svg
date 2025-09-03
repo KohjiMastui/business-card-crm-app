@@ -1,0 +1,35 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="circuit-15" x="0" y="0" width="50" height="50" patternUnits="userSpaceOnUse">
+          <rect width="50" height="50" fill="#065f46"/>
+          <path d="M10,10 L40,10 M25,10 L25,40 M10,40 L40,40" stroke="#10b981" stroke-width="1" opacity="0.4"/>
+          <circle cx="25" cy="25" r="3" fill="#10b981" opacity="0.3"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#circuit-15)"/>
+  
+  
+  <!-- Executive header with elegant underline -->
+  <text x="25" y="35" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2px">テルモ</text>
+  <line x1="25" y1="42" x2="295" y2="42" stroke="#a7f3d0" stroke-width="2"/>
+  
+  <!-- Premium name styling -->
+  <text x="25" y="80" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="300" letter-spacing="-0.5px">石川</text>
+  <text x="25" y="110" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">陽葵</text>
+  
+  <!-- Position with executive styling -->
+  <rect x="20" y="120" width="76" height="22" fill="#a7f3d0" opacity="0.12" rx="2"/>
+  <text x="30" y="135" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.3px">UXデザイナー</text>
+  
+  <!-- Contact information in executive format -->
+  <g font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">
+    <text x="25" y="165" fill="#a7f3d0">E-MAIL</text>
+    <text x="80" y="165" fill="white">石川.陽葵@company.co.jp</text>
+    <text x="25" y="185" fill="#a7f3d0">PHONE</text>
+    <text x="80" y="185" fill="white">03-9200-4434</text>
+  </g>
+  
+  <!-- Watermark -->
+  <text x="290" y="190" fill="white" opacity="0.1" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

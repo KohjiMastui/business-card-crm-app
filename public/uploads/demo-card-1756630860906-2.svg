@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="grid-2" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+          <rect width="20" height="20" fill="#fefefe"/>
+          <path d="M20,0 L0,0 L0,20" stroke="#f8fafc" stroke-width="1" opacity="0.8"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#grid-2)"/>
+  <rect width="320" height="200" stroke="#d1d5db" stroke-width="2" fill="none"/>
+  
+  <!-- Split design with asymmetric layout -->
+  <rect x="0" y="0" width="120" height="200" fill="#059669" opacity="0.15"/>
+  <line x1="120" y1="0" x2="120" y2="200" stroke="#059669" stroke-width="2" opacity="0.8"/>
+  
+  <!-- Left section - Company info -->
+  <text x="15" y="30" fill="#1f2937" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.5px">KDDI</text>
+  <text x="15" y="50" fill="#059669" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">COMPANY</text>
+  
+  <!-- Right section - Personal info -->
+  <text x="140" y="40" fill="#1f2937" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">加藤</text>
+  <text x="140" y="65" fill="#1f2937" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="300">四郎</text>
+  <text x="140" y="85" fill="#059669" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500">財務部長</text>
+  
+  <!-- Contact details -->
+  <g fill="#059669" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="140" y="120">✉ 加藤.四郎@inc.co.jp</text>
+    <text x="140" y="140">☎ 03-6509-5815</text>
+    <text x="140" y="160">🌐 www.kddi.com</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="#1f2937" opacity="0.12" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

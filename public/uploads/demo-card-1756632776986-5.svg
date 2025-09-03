@@ -1,0 +1,27 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="320" height="200" fill="#ffffff"/>
+  <rect width="320" height="200" stroke="#f3f4f6" stroke-width="2" fill="none"/>
+  
+  <!-- Minimal edge accent -->
+  <rect x="0" y="0" width="320" height="8" fill="#4f46e5" opacity="0.8"/>
+  
+  <!-- Ultra-clean company name -->
+  <text x="25" y="40" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="2px">ダイキン工業</text>
+  
+  <!-- Minimalist name presentation -->
+  <text x="25" y="80" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="100">村上</text>
+  <text x="25" y="110" fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600">智子</text>
+  
+  <!-- Clean position -->
+  <text x="25" y="135" fill="#4f46e5" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="300">プロダクトマネージャー</text>
+  
+  <!-- Minimal contact info -->
+  <g fill="#2d3748" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="300">
+    <text x="25" y="165">村上.智子@ltd.co.jp</text>
+    <text x="25" y="185">03-5390-6884</text>
+  </g>
+  
+  <!-- Subtle watermark -->
+  <text x="295" y="195" fill="#2d3748" opacity="0.06" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

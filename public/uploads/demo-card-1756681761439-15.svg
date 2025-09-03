@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="white-stripe-15" x="0" y="0" width="8" height="200" patternUnits="userSpaceOnUse">
+          <rect width="4" height="200" fill="#ffffff"/>
+          <rect x="4" width="4" height="200" fill="#f8fafc"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#white-stripe-15)"/>
+  
+  
+  <!-- Flowing curved elements -->
+  <path d="M0,50 Q100,30 200,50 T400,50" stroke="#1e40af" stroke-width="3" fill="none" opacity="0.3"/>
+  <path d="M-50,150 Q150,130 250,150 T450,150" stroke="#1e40af" stroke-width="2" fill="none" opacity="0.2"/>
+  
+  <!-- Artistic company name placement -->
+  <text x="30" y="35" fill="#1a1a1a" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.8px" transform="rotate(-2 30 35)">NTTドコモ</text>
+  
+  <!-- Flowing name design -->
+  <text x="35" y="90" fill="#1a1a1a" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="200" letter-spacing="-0.3px">遠藤</text>
+  <text x="40" y="120" fill="#1a1a1a" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2px">蒼</text>
+  
+  <!-- Position with artistic flair -->
+  <text x="45" y="145" fill="#1e40af" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" style="font-style: italic;">営業部長</text>
+  
+  <!-- Contact in flowing layout -->
+  <g fill="#1e40af" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="220" y="120" transform="rotate(2 220 120)">遠藤.蒼@corp.co.jp</text>
+    <text x="215" y="140" transform="rotate(-1 215 140)">03-6062-8901</text>
+  </g>
+  
+  <!-- Artistic watermark -->
+  <text x="280" y="180" fill="#1a1a1a" opacity="0.08" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" transform="rotate(5 280 180)">DEMO</text>
+</svg>

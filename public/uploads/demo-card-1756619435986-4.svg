@@ -1,0 +1,33 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+    <defs>
+      <linearGradient id="grad-4" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+  <rect width="320" height="200" fill="url(#grad-4)" stroke="none"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="280" cy="30" r="40" fill="#e9d5ff" opacity="0.1"/>
+  <circle cx="300" cy="170" r="25" fill="#e9d5ff" opacity="0.15"/>
+  
+  <!-- Company name with decorative element -->
+  <rect x="20" y="20" width="4" height="25" fill="#e9d5ff"/>
+  <text x="35" y="35" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600">チームラボ</text>
+  
+  <!-- Person name -->
+  <text x="25" y="75" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="300">林</text>
+  <text x="25" y="105" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">大翔</text>
+  
+  <!-- Position with background -->
+  <rect x="20" y="115" width="108" height="20" fill="#e9d5ff" opacity="0.2" rx="10"/>
+  <text x="30" y="128" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500">データサイエンティスト</text>
+  
+  <!-- Contact info with creative layout -->
+  <text x="25" y="160" fill="#e9d5ff" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500">@ 林.大翔@inc.co.jp</text>
+  <text x="25" y="180" fill="#e9d5ff" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500">☎ 03-8162-4297</text>
+  
+  <!-- Demo watermark -->
+  <text x="160" y="15" fill="white" opacity="0.1" font-family="'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="middle">DEMO</text>
+</svg>

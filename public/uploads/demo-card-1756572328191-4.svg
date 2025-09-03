@@ -1,0 +1,26 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc2626;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#grad5)"/>
+  <rect x="0" y="0" width="320" height="200" stroke="#e5e5e5" stroke-width="2" fill="none"/>
+  
+  <!-- Company name -->
+  <text x="20" y="30" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">トヨタ自動車</text>
+  
+  <!-- Person name -->
+  <text x="20" y="60" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="bold">山田 京子</text>
+  
+  <!-- Position -->
+  <text x="20" y="85" fill="#fecaca" font-family="Arial, sans-serif" font-size="12">マーケティング部長</text>
+  
+  <!-- Contact info -->
+  <text x="20" y="120" fill="#fef2f2" font-family="Arial, sans-serif" font-size="10">📧 山田.京子@inc.co.jp</text>
+  <text x="20" y="140" fill="#fef2f2" font-family="Arial, sans-serif" font-size="10">📞 03-1011-7723</text>
+  
+  <!-- Demo watermark -->
+  <text x="280" y="190" fill="rgba(255,255,255,0.3)" font-family="Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+  
+      <rect width="320" height="200" fill="#ffffff"/>
+      <rect x="5" y="5" width="310" height="190" fill="none" stroke="#e2e8f0" stroke-width="1" opacity="0.6"/>
+  
+  
+  <!-- Sophisticated header section -->
+  <rect x="0" y="0" width="320" height="55" fill="#059669" opacity="0.12"/>
+  <rect x="0" y="50" width="320" height="2" fill="#059669" opacity="0.8"/>
+  
+  <!-- Company name -->
+  <text x="25" y="32" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.8px">ココナラ</text>
+  
+  <!-- Person name -->
+  <text x="25" y="85" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">加藤 良子</text>
+  
+  <!-- Position -->
+  <text x="25" y="110" fill="#059669" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="500">デザインディレクター</text>
+  
+  <!-- Professional contact section -->
+  <rect x="20" y="130" width="280" height="50" fill="none" stroke="#059669" stroke-width="1.5" opacity="0.4" rx="5"/>
+  
+  <!-- Contact labels and info -->
+  <g font-family="'Inter', 'Segoe UI', Arial, sans-serif">
+    <text x="30" y="148" fill="#059669" font-size="9" font-weight="600" opacity="0.8">EMAIL</text>
+    <text x="30" y="163" fill="#1a202c" font-size="11" font-weight="400">加藤.良子@ltd.co.jp</text>
+    <text x="180" y="148" fill="#059669" font-size="9" font-weight="600" opacity="0.8">PHONE</text>
+    <text x="180" y="163" fill="#1a202c" font-size="11" font-weight="400">03-9129-4393</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="45" fill="#1a202c" opacity="0.12" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

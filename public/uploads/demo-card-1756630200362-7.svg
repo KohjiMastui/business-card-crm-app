@@ -1,0 +1,30 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+  
+      <rect width="320" height="200" fill="#ffffff"/>
+      <rect x="5" y="5" width="310" height="190" fill="none" stroke="#e2e8f0" stroke-width="1" opacity="0.6"/>
+  
+  
+  <!-- Flowing curved elements -->
+  <path d="M0,50 Q100,30 200,50 T400,50" stroke="#059669" stroke-width="3" fill="none" opacity="0.3"/>
+  <path d="M-50,150 Q150,130 250,150 T450,150" stroke="#059669" stroke-width="2" fill="none" opacity="0.2"/>
+  
+  <!-- Artistic company name placement -->
+  <text x="30" y="35" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.8px" transform="rotate(-2 30 35)">ダイキン工業</text>
+  
+  <!-- Flowing name design -->
+  <text x="35" y="90" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="200" letter-spacing="-0.3px">中村</text>
+  <text x="40" y="120" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2px">拓海</text>
+  
+  <!-- Position with artistic flair -->
+  <text x="45" y="145" fill="#059669" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" style="font-style: italic;">カスタマーサクセス部長</text>
+  
+  <!-- Contact in flowing layout -->
+  <g fill="#059669" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="220" y="120" transform="rotate(2 220 120)">中村.拓海@company.co.jp</text>
+    <text x="215" y="140" transform="rotate(-1 215 140)">03-8632-8777</text>
+  </g>
+  
+  <!-- Artistic watermark -->
+  <text x="280" y="180" fill="#1a202c" opacity="0.08" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" transform="rotate(5 280 180)">DEMO</text>
+</svg>

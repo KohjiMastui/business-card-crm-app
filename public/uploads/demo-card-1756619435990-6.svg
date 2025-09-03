@@ -1,0 +1,22 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="320" height="200" fill="#0f172a" stroke="none"/>
+  <rect x="0" y="0" width="8" height="200" fill="#64748b"/>
+  
+  <!-- Company name -->
+  <text x="25" y="35" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">マネーフォワード</text>
+  
+  <!-- Person name -->
+  <text x="25" y="70" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="300">坂本</text>
+  <text x="25" y="95" fill="white" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">京子</text>
+  
+  <!-- Position -->
+  <text x="25" y="120" fill="#64748b" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">開発部長</text>
+  
+  <!-- Contact info -->
+  <text x="25" y="150" fill="#64748b" font-family="'Segoe UI', Arial, sans-serif" font-size="11">坂本.京子@ltd.co.jp</text>
+  <text x="25" y="170" fill="#64748b" font-family="'Segoe UI', Arial, sans-serif" font-size="11">03-4345-5587</text>
+  
+  <!-- Demo watermark -->
+  <text x="300" y="190" fill="white" opacity="0.15" font-family="'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

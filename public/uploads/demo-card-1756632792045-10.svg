@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="waves-10" x="0" y="0" width="100" height="20" patternUnits="userSpaceOnUse">
+          <path d="M0,10 Q25,0 50,10 T100,10" stroke="#3b82f6" stroke-width="2" fill="none" opacity="0.3"/>
+        </pattern>
+      </defs>
+  
+      <rect width="320" height="200" fill="#1e3a8a"/>
+      <rect width="320" height="200" fill="url(#waves-10)"/>
+  
+  
+  <!-- Minimal edge accent -->
+  <rect x="0" y="0" width="320" height="8" fill="#dbeafe" opacity="0.8"/>
+  
+  <!-- Ultra-clean company name -->
+  <text x="25" y="40" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="2px">ココナラ</text>
+  
+  <!-- Minimalist name presentation -->
+  <text x="25" y="80" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="100">松本</text>
+  <text x="25" y="110" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600">蓮</text>
+  
+  <!-- Clean position -->
+  <text x="25" y="135" fill="#dbeafe" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="300">専務取締役</text>
+  
+  <!-- Minimal contact info -->
+  <g fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="300">
+    <text x="25" y="165">松本.蓮@inc.co.jp</text>
+    <text x="25" y="185">03-2291-6082</text>
+  </g>
+  
+  <!-- Subtle watermark -->
+  <text x="295" y="195" fill="white" opacity="0.06" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

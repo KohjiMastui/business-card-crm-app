@@ -1,0 +1,34 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <linearGradient id="linear-1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#059669;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+  <rect width="320" height="200" fill="url(#linear-1)"/>
+  
+  
+  <!-- Minimal edge accent -->
+  <rect x="0" y="0" width="320" height="8" fill="#d1fae5" opacity="0.8"/>
+  
+  <!-- Ultra-clean company name -->
+  <text x="25" y="40" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="2px">キーエンス</text>
+  
+  <!-- Minimalist name presentation -->
+  <text x="25" y="80" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="100">木村</text>
+  <text x="25" y="110" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600">大翔</text>
+  
+  <!-- Clean position -->
+  <text x="25" y="135" fill="#d1fae5" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="300">エンジニアリングマネージャー</text>
+  
+  <!-- Minimal contact info -->
+  <g fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="300">
+    <text x="25" y="165">木村.大翔@inc.co.jp</text>
+    <text x="25" y="185">03-6885-2071</text>
+  </g>
+  
+  <!-- Subtle watermark -->
+  <text x="295" y="195" fill="white" opacity="0.06" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

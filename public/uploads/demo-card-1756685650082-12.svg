@@ -1,0 +1,40 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <radialGradient id="radial-12" cx="50%" cy="50%" r="70%">
+          <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:1" />
+          <stop offset="50%" style="stop-color:#0284c7;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#0369a1;stop-opacity:1" />
+        </radialGradient>
+      </defs>
+        <pattern id="overlay-waves-12" x="0" y="0" width="100" height="20" patternUnits="userSpaceOnUse">
+          <path d="M0,10 Q25,5 50,10 T100,10" stroke="rgba(255,255,255,0.1)" stroke-width="1" fill="none"/>
+        </pattern>
+  
+        <rect width="320" height="200" fill="url(#radial-12)"/>
+        <rect width="320" height="200" fill="url(#overlay-waves-12)"/>
+  
+  
+  <!-- Split design with asymmetric layout -->
+  <rect x="0" y="0" width="120" height="200" fill="#bae6fd" opacity="0.15"/>
+  <line x1="120" y1="0" x2="120" y2="200" stroke="#bae6fd" stroke-width="2" opacity="0.8"/>
+  
+  <!-- Left section - Company info -->
+  <text x="15" y="30" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.5px">オリンパス</text>
+  <text x="15" y="50" fill="#bae6fd" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">COMPANY</text>
+  
+  <!-- Right section - Personal info -->
+  <text x="140" y="40" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">佐藤</text>
+  <text x="140" y="65" fill="white" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="300">杏</text>
+  <text x="140" y="85" fill="#bae6fd" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500">財務部長</text>
+  
+  <!-- Contact details -->
+  <g fill="#bae6fd" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="400">
+    <text x="140" y="120">✉ 佐藤.杏@company.co.jp</text>
+    <text x="140" y="140">☎ 03-1792-2576</text>
+    <text x="140" y="160">🌐 www.olympus.co.jp</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="white" opacity="0.12" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>

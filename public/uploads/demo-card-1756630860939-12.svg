@@ -1,0 +1,39 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="lines-12" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+          <path d="M0,20 L40,20" stroke="#f1f5f9" stroke-width="1" opacity="0.3"/>
+          <path d="M20,0 L20,40" stroke="#f1f5f9" stroke-width="1" opacity="0.3"/>
+        </pattern>
+      </defs>
+  
+      <rect width="320" height="200" fill="#fdfdfd"/>
+      <rect width="320" height="200" fill="url(#lines-12)"/>
+  <rect width="320" height="200" stroke="#e2e8f0" stroke-width="2" fill="none"/>
+  
+  <!-- Elegant frame design -->
+  <rect x="15" y="15" width="290" height="170" fill="none" stroke="#0891b2" stroke-width="2" opacity="0.8"/>
+  <rect x="10" y="10" width="300" height="180" fill="none" stroke="#0891b2" stroke-width="1" opacity="0.4"/>
+  
+  <!-- Corner decorations -->
+  <circle cx="25" cy="25" r="3" fill="#0891b2" opacity="0.6"/>
+  <circle cx="295" cy="25" r="3" fill="#0891b2" opacity="0.6"/>
+  <circle cx="25" cy="175" r="3" fill="#0891b2" opacity="0.6"/>
+  <circle cx="295" cy="175" r="3" fill="#0891b2" opacity="0.6"/>
+  
+  <!-- Framed content -->
+  <text x="160" y="45" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1px" text-anchor="middle">クラウドワークス</text>
+  
+  <text x="160" y="85" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="300" text-anchor="middle">長谷川</text>
+  <text x="160" y="110" fill="#1a202c" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">凛</text>
+  
+  <text x="160" y="130" fill="#0891b2" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">バックエンドエンジニア</text>
+  
+  <!-- Centered contact info -->
+  <g fill="#0891b2" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">
+    <text x="160" y="155">長谷川.凛@ltd.co.jp</text>
+    <text x="160" y="175">03-2600-8283</text>
+  </g>
+  
+  <text x="280" y="30" fill="#1a202c" opacity="0.08" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8">DEMO</text>
+</svg>

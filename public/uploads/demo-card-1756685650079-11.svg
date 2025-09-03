@@ -1,0 +1,33 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  
+      <defs>
+        <pattern id="white-texture-11" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+          <rect width="6" height="6" fill="#ffffff"/>
+          <rect x="2" y="2" width="2" height="2" fill="#f9fafb" opacity="0.4"/>
+        </pattern>
+      </defs>
+  <rect width="320" height="200" fill="url(#white-texture-11)"/>
+  <rect width="320" height="200" stroke="#e5e7eb" stroke-width="2" fill="none"/>
+  
+  <!-- Company name -->
+  <text x="25" y="35" fill="#4b5563" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.5px">メルカリ</text>
+  
+  <!-- Person name -->
+  <text x="25" y="70" fill="#4b5563" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">山口 大翔</text>
+  
+  <!-- Position -->
+  <text x="25" y="95" fill="#9333ea" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400">デザインディレクター</text>
+  
+  <!-- Elegant divider line -->
+  <line x1="25" y1="110" x2="295" y2="110" stroke="#9333ea" stroke-width="1.5" opacity="0.6"/>
+  
+  <!-- Contact info with modern styling -->
+  <g fill="#9333ea" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400">
+    <text x="25" y="135">✉ 山口.大翔@inc.co.jp</text>
+    <text x="25" y="155">☎ 03-9607-9693</text>
+    <text x="25" y="175">🌐 about.mercari.com</text>
+  </g>
+  
+  <!-- Demo watermark -->
+  <text x="290" y="190" fill="#4b5563" opacity="0.15" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="8" text-anchor="end">DEMO</text>
+</svg>
